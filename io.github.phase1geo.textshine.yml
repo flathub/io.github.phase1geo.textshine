@@ -40,8 +40,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/phase1geo/TextShine.git
-        tag: 3.0.0
-        commit: 6e95545b14fb2a616bf32815920739f0ff733de4
+        tag: 3.0.1
+        commit: 3e56a093630007ed09e1a3d85dc82c8319c1afd1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/phase1geo/TextShine/releases/latest
